@@ -11,10 +11,11 @@ El logo es un zorro outline (no lobo). Archivos en `Lidway CC Branding/`:
 
 **Pendiente:** Versión zorro blanco/verde sobre fondo oscuro (#0a0a0f) para diseños dark.
 
-### Canva asset_ids (actualizar cuando estén disponibles)
-- logo_fondo_blanco: `PENDIENTE`
-- logo_fondo_verde: `PENDIENTE`
-- logo naranja (pendiente crear): `PENDIENTE`
+### Canva asset_ids
+- logo_fondo_blanco: `MAHGco5-_aM`
+- logo_fondo_verde: `MAHGciJdB7c`
+- logo_fondo_naranja: `PENDIENTE` — zorro blanco sobre naranja/coral, con textura de puntos
+- carrusel_template_variantes: `PENDIENTE` — referencia visual 3 variantes (blanco, naranja, amber)
 
 ---
 
@@ -69,6 +70,9 @@ Google Fonts URL:
 
 ---
 
+## Archivos de referencia visual
+- `logo_fondo_naranja.png` — zorro blanco sobre fondo naranja/coral con textura de puntos. Template para slides naranja.
+- `carrusel_template_variantes.png` — 3 variantes de carrusel: fondo blanco, fondo naranja/coral, fondo amber/gold. Referencia de paleta para diseños LinkedIn.
+
 ## Variantes de logo pendientes
-- [ ] Zorro blanco sobre fondo oscuro (`#0a0a0f`) — para carruseles dark
-- [ ] Zorro sobre fondo naranja (`#E8824A`) — para posts LinkedIn
+- [ ] Zorro blanco/verde sobre fondo oscuro (`#0a0a0f`) — para carruseles dark
